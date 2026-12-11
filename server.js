@@ -236,7 +236,7 @@ function action(b) {
         if (
             a === 'start' &&
             r.phase === 'lobby' &&
-            r.players.length >= 4 &&
+            r.players.length >= 2 &&
             r.players.length <= 10
         ) {
             r.total =
